@@ -1,0 +1,17 @@
+{
+  "name": "image-resizer-electron",
+  "productName": "MS Image Resizer",
+  "version": "1.0.0",
+  "description": "app to resize image dimensions",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "shamanth",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^38.1.1",
+    "resize-img": "^2.0.0",
+    "toastify-js": "^1.12.0"
+  }
+}
